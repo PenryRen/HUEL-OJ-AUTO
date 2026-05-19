@@ -16,7 +16,7 @@ HUEL的OJ系统自动刷题工具,支持所有兼容openai api的模型.
 ## 1.准备项目代码
 使用git拉取项目仓库代码
 ```bash
-git clone https://github.com/PenryRen/HUEL-OJ-AUTO.git main
+git clone https://github.com/PenryRen/HUEL-OJ-AUTO.git master
 ```
 
 在项目目录`./HUEL-OJ-AUTO`下创建名为`oj-auto.toml`的配置文件
